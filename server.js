@@ -5,6 +5,7 @@ import dotenv from 'dotenv';
 import { initDb } from './src/db.js';
 import { setupCalendlyRoutes } from './src/integrations/calendly.js';
 import { setupAcuityRoutes } from './src/integrations/acuity.js';
+import { setupSquareRoutes } from './src/integrations/square.js';
 import { setupWebhookRoutes } from './src/webhooks.js';
 
 dotenv.config();
